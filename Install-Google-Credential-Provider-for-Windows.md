@@ -19,8 +19,7 @@ Note: If you downloaded an installer file before December 16, 2020 (version 87.0
 
 Before you begin: If you haven't already, [prepare to install GCPWP.](https://support.google.com/a/answer/9543613)
 
-Sign in to your Google Admin console.
-Sign in using an administrator account
+Sign in to your Google Admin console. Sign in using an administrator account.
 
 From the Admin console Home page, go to Devices.
 Click Settingsand thenWindows settingsand thenGoogle Credential Provider for Windows setupand thenDownload GCPW.
@@ -30,10 +29,10 @@ Open the Command Prompt.
 To install the 64-bit client, run gcpwstandaloneenterprise64.exe as administrator. To install the 32-bit client, run gcpwstandaloneenterprise.exe as administrator.
 The installation creates 4 files:
 
-C:\Program Files\Google\CredentialProvider\version number\Gaia.dll
-C:\Program Files\Google\CredentialProvider\version number\gcp_setup.exe
-C:\Program Files\Google\CredentialProvider\version number\gcp_eventlog_provider.dll
-C:\Program Files\Google\CredentialProvider\version number\extension\gcpw_extension.exe
+* C:\Program Files\Google\CredentialProvider\version number\Gaia.dll
+* C:\Program Files\Google\CredentialProvider\version number\gcp_setup.exe
+* C:\Program Files\Google\CredentialProvider\version number\gcp_eventlog_provider.dll
+* C:\Program Files\Google\CredentialProvider\version number\extension\gcpw_extension.exe
 (Optional) To help Google improve GCPW, on the device you can enable automatic error reporting for GCPW.
 ## Step 2. Set GCPW allowed domains and optional settings
 Before a user can sign in through GCPW, you must set which domains are allowed. You can also control other settings such as auto-enrollment in Windows device management and offline access. Use the configuration method that meets your goals:
