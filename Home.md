@@ -20,7 +20,7 @@ Note: If you downloaded an installer file before December 16, 2020 (version 87.0
 Before you begin: If you haven't already, [prepare to install GCPWP.](https://support.google.com/a/answer/9543613)
 
 Sign in to your Google Admin console.
-Sign in using an administrator account, not your current account adi.superb@gmail.com
+Sign in using an administrator account, not your current account xxx@mail.com
 
 From the Admin console Home page, go to Devices.
 Click Settingsand thenWindows settingsand thenGoogle Credential Provider for Windows setupand thenDownload GCPW.
