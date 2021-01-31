@@ -33,6 +33,7 @@ The installation creates 4 files:
 * C:\Program Files\Google\CredentialProvider\version number\gcp_setup.exe
 * C:\Program Files\Google\CredentialProvider\version number\gcp_eventlog_provider.dll
 * C:\Program Files\Google\CredentialProvider\version number\extension\gcpw_extension.exe
+
 (Optional) To help Google improve GCPW, on the device you can enable automatic error reporting for GCPW.
 ## Step 2. Set GCPW allowed domains and optional settings
 Before a user can sign in through GCPW, you must set which domains are allowed. You can also control other settings such as auto-enrollment in Windows device management and offline access. Use the configuration method that meets your goals:
