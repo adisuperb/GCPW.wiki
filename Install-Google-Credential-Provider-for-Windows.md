@@ -46,3 +46,5 @@ Configure GCPW settings in your Admin console (recommended)
 Configure GCPW with the device's registry settings
 ## Step 3. Manage GCPW devices
 The user can now sign in to the device with GCPW. If they have problems signing in, see Troubleshoot GCPW. After users sign in for the first time, the device is listed in the Admin console and you can view device details.
+
+## [Link Details in Google](https://support.google.com/a/answer/9250996?hl=en)
